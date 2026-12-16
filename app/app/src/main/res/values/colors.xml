@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="iron_bg">#17090b</color>
+    <color name="iron_red">#b30d1e</color>
+    <color name="iron_gold">#f5b921</color>
+    <color name="iron_cream">#fbeed3</color>
+    <color name="ic_launcher_background">#17090b</color>
+</resources>
